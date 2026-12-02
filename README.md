@@ -21,6 +21,7 @@
 - [MDX](#mdx)
 - [Makefile](#makefile)
 - [Markdown](#markdown)
+- [Monkey C](#monkey-c)
 - [Others](#others)
 - [PLSQL](#plsql)
 - [Python](#python)
@@ -164,6 +165,10 @@
 
 - [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) - Master programming by recreating your favorite technologies from scratch.
 
+## Monkey C 
+
+- [hatl/hasscontrol](https://github.com/hatl/hasscontrol) - Simple garmin widget to control home assistant scenes
+
 ## Others 
 
 - [travisvn/awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills) - A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows — particularly Claude Code
@@ -206,6 +211,7 @@
 
 ## Python 
 
+- [datapao/datapao-workspace-wrapped](https://github.com/datapao/datapao-workspace-wrapped) - Year-in-review story of a Databricks workspace, served as a Databricks App
 - [ChrisDKN/Amethyst-Mod-Manager](https://github.com/ChrisDKN/Amethyst-Mod-Manager) - A Linux native mod manager for a variety of games
 - [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) - Open-source plugin for designing and reviewing software with agents
 - [NVIDIA/structured-data-models](https://github.com/NVIDIA/structured-data-models) - Foundation Models for Structured Data
@@ -437,7 +443,7 @@
 
 ## Verilog 
 
-- [nonarkitten/amiga_replacement_project](https://github.com/nonarkitten/amiga_replacement_project) - This is an attempt to make clean Verilog sources for each chip on the Amiga.
+- [nonarkitten/amiga_replacement_project](https://github.com/nonarkitten/amiga_replacement_project) - This is an attempt to make clean Verilog sources for each chip on the Amiga. It has also become a bit of a document preservation project and contributions are welcome.
 
 
 ## License

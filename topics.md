@@ -1049,6 +1049,7 @@
 
 ## others 
 
+- [anthropics/rattle](https://github.com/anthropics/rattle) - 
 - [Kvan7/Exiled-Exchange-2](https://github.com/Kvan7/Exiled-Exchange-2) - Path of Exile 2 trading app for price checking
 - [datapao/datapao-workspace-wrapped](https://github.com/datapao/datapao-workspace-wrapped) - Year-in-review story of a Databricks workspace, served as a Databricks App
 - [hatl/hasscontrol](https://github.com/hatl/hasscontrol) - Simple garmin widget to control home assistant scenes
